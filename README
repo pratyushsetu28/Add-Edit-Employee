@@ -1,0 +1,31 @@
+![Add / Edit Employee project banner](docs/assets/banner.svg)
+
+# Add / Edit Employee
+
+A documented employee-management application.
+
+**[Browse the source](https://github.com/pratyushsetu28/Add-Edit-Employee)** · **[Applied AI portfolio](https://pratyushsetu28.github.io/pratyushsetu28/)**
+
+## Project guide
+
+Start with `backend/`, the requirements document and the supplied schema files. Review the original documentation below for the project context.
+
+```sh
+git clone https://github.com/pratyushsetu28/Add-Edit-Employee.git
+cd Add-Edit-Employee
+```
+
+## At a glance
+
+```mermaid
+flowchart LR
+  A["Requirements"] --> B["backend"] --> C["employee records"]
+```
+
+## Project status
+
+This is earlier work preserved as source and learning material. Its original code
+and history are unchanged by this documentation update. The runtime has not been
+revalidated in the current portfolio update. Setup can require the original data,
+services or dependency versions. Use your own configuration and keep credentials
+outside source control.
